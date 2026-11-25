@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持与常见问题 — 轻舟 CPA</title>
+  <style>
+    :root {
+      --bg: #f4f5f8;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --primary: #1e4fd8;
+      --border: rgba(15, 23, 42, 0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      padding: 32px 18px 64px;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 30px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 18px;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .sub { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+    .faq { margin-bottom: 20px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .faq:last-of-type { border-bottom: none; }
+    .faq h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+    .faq p { font-size: 14px; color: var(--muted); }
+    .contact {
+      background: #eff6ff;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #1e3a8a;
+    }
+    .contact a { color: var(--primary); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">← 返回轻舟 CPA 主页</a>
+    <h1>技术支持与常见问题</h1>
+    <p class="sub">使用轻舟 CPA 过程中遇到任何问题，都可以先查阅下方说明或直接反馈给开发者。</p>
+
+    <div class="faq">
+      <h2>1. 如何恢复已购买的「轻舟 CPA Pro」？</h2>
+      <p>请确认当前设备登录了原购买时的 Apple 账户，进入应用「设置 → 查看 Pro」，点击底部的「恢复购买」按钮即可即时恢复永久权益。</p>
+    </div>
+
+    <div class="faq">
+      <h2>2. 如何备份或换机迁移我的备考记录？</h2>
+      <p>在「设置 → 数据安全与备份」中点击「导出全量 JSON 本地备份」，将文件保存到 Apple「文件」App 或隔空投送到新设备；在新设备的冷启动首屏或设置页点击「导入 JSON 备份」即可无损合并恢复（含错题图片与学习进度）。</p>
+    </div>
+
+    <div class="faq">
+      <h2>3. 错题「去红蓝笔迹」效果如何达到最佳？</h2>
+      <p>建议在自然光或台灯下使用「文档扫描」拍摄纸质题目，系统会自动裁边拉直；扫描后点击缩略图或「一键去红蓝笔迹」，可按住图片对比原图，并在导出时选择「纯净重做卷」PDF 或 Word 打印重刷。</p>
+    </div>
+
+    <div class="faq">
+      <h2>4. 桌面小组件勾选后没有立刻更新主 App 进度？</h2>
+      <p>在中号「今日任务」小组件上打勾会立即更新桌面状态，并在您下一次打开轻舟 CPA 时自动同步写入学习记录、更新周计划与总池子百分比，同时生成待自评记录。</p>
+    </div>
+
+    <div class="faq">
+      <h2>5. 没收到每日提醒或艾宾浩斯复盘通知？</h2>
+      <p>请前往 iOS「系统设置 → 通知 → 轻舟 CPA」确认已允许通知，并在应用内「设置 → 学习提醒」中开启对应开关。</p>
+    </div>
+
+    <div class="contact">
+      <strong>问题反馈与功能建议：</strong><br />
+      欢迎前往反馈页提交 Issue：<a href="https://github.com/initiald0824/qingzhou-cpa-site/issues" target="_blank" rel="noopener">github.com/initiald0824/qingzhou-cpa-site/issues</a>（通常会在 24 小时内回复）。
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — 轻舟 CPA</title>
+  <style>
+    :root {
+      --bg: #f4f5f8;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --primary: #1e4fd8;
+      --border: rgba(15, 23, 42, 0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      padding: 32px 18px 64px;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 30px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 18px;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    h2 { font-size: 17px; font-weight: 700; margin: 24px 0 8px; }
+    p, li { font-size: 15px; color: var(--muted); }
+    ul { padding-left: 20px; margin-top: 6px; }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: #eff6ff;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 18px 0;
+      color: #1e3a8a;
+      font-size: 14px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">← 返回轻舟 CPA 主页</a>
+    <h1>隐私政策</h1>
+    <p class="meta">生效与更新日期：2026 年 11 月 25 日 · 适用应用：轻舟 CPA（iOS / iPadOS）</p>
+
+    <div class="callout">
+      核心承诺：轻舟 CPA 不收集您的个人身份信息，不接入任何第三方广告或统计追踪 SDK，您的全部备考数据均仅存储在您自己的设备与个人私有 iCloud（开启时）中。
+    </div>
+
+    <h2>1. 我们收集哪些数据？</h2>
+    <p>轻舟 CPA 不设立自建后台服务器，也不会向开发者或任何第三方上传您的备考计划、专注记录、复盘笔记、错题图片或备忘录内容。</p>
+
+    <h2>2. 数据如何存储与处理？</h2>
+    <ul>
+      <li><strong>本机持久存储</strong>：您的学习数据通过 Apple 原生 SwiftData 框架存储在您当前设备的本地沙盒中。</li>
+      <li><strong>端侧离线处理</strong>：错题扫描（VisionKit）、去红蓝笔迹与试卷漂白（CoreImage）、PDF 与 Word（<code>.docx</code>）导出、3:4 打卡日签生成及 JSON 备份导出均 100% 在设备本地离线完成。</li>
+      <li><strong>可选 iCloud 同步</strong>：若您在支持 iCloud 同步的版本中开启同步，数据仅通过 Apple CloudKit 私有数据库在您本人登录同一 Apple 账户的设备间同步，开发者无法读取。</li>
+      <li><strong>数据导出与删除</strong>：您可以随时在应用内删除任意记录、卸载应用清除本地数据，或在「设置」中导出/导入 JSON 备份。</li>
+    </ul>
+
+    <h2>3. 系统权限说明</h2>
+    <ul>
+      <li><strong>相机权限</strong>：仅在您主动点击「文档扫描」拍摄纸质错题时使用。</li>
+      <li><strong>相册读取与保存权限</strong>：仅在您主动选择导入错题/备忘录图片，或主动保存打卡日签海报到相册时使用。</li>
+      <li><strong>通知权限</strong>：仅在您主动开启「每日学习提醒」或「艾宾浩斯到期提醒」时用于发送本地定时通知。</li>
+    </ul>
+
+    <h2>4. 应用内购买</h2>
+    <p>「轻舟 CPA Pro 永久买断」交易完全由 Apple App Store 及 StoreKit 2 安全处理，本应用不会获取或存储您的银行卡、账单地址等支付敏感信息。</p>
+
+    <h2>5. 联系我们</h2>
+    <p>如您对本隐私政策有任何疑问或建议，请访问 <a href="./support.html" style="color: var(--primary);">技术支持页</a> 或通过 GitHub Issues 与开发者联系。</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>轻舟 CPA — 纯苹果原生注册会计师备考工作台</title>
+  <style>
+    :root {
+      --bg: #f4f5f8;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --primary: #1e4fd8;
+      --hero-start: #142d6b;
+      --hero-end: #2563eb;
+      --border: rgba(15, 23, 42, 0.07);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 36px 20px 64px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
+      color: #fff;
+      border-radius: 26px;
+      padding: 40px 32px;
+      box-shadow: 0 18px 40px rgba(20, 45, 107, 0.18);
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .hero p { font-size: 16px; color: rgba(255, 255, 255, 0.88); max-width: 560px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.03);
+    }
+    .card h2 { font-size: 16px; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    }
+    .btn.primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: transparent;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="badge">iPhone · iPad 纯原生 · 零广告零订阅</div>
+      <h1>轻舟 CPA</h1>
+      <p>一款专为中国注册会计师（CPA）考生打造的极简备考执行工作台。不卖网课、不做臃肿题库，专注于把漫长复杂的六科备考拆解为每天看得见的进度、艾宾浩斯复盘与端侧去笔迹错题闭环。</p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>三层联动计划体系</h2>
+        <p>内置专业六科与综合阶段官方章节大纲。计划总池子 → 每周目标 → 每日打卡自动汇总，支持加班一键温和顺延。</p>
+      </div>
+      <div class="card">
+        <h2>学后自评 &amp; 艾宾浩斯</h2>
+        <p>打勾后 1 秒标记掌握度，支持单独拆出薄弱子知识点，按 +1/+3/+7/+15 天遗忘曲线自动回推提醒。</p>
+      </div>
+      <div class="card">
+        <h2>扫错题 · 去笔迹 · 导 Word/PDF</h2>
+        <p>VisionKit 自动裁边扫描，端侧 CoreImage 一键擦除红蓝手写笔迹并漂白纸底，离线生成纯净重做卷打印。</p>
+      </div>
+      <div class="card">
+        <h2>专注表盘 &amp; 灵动岛小组件</h2>
+        <p>60 刻度专注计时联动任务与热力图，支持锁屏实时活动、灵动岛与 iOS 17 桌面交互式直接打勾。</p>
+      </div>
+    </section>
+
+    <div class="links">
+      <a class="btn primary" href="./support.html">技术支持与常见问题</a>
+      <a class="btn" href="./privacy.html">隐私政策</a>
+    </div>
+
+    <footer>
+      <p>© 2026 轻舟 CPA · 沉住气，你正在变强</p>
+    </footer>
+  </div>
+</body>
+</html>
